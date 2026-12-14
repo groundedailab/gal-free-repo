@@ -1,0 +1,4 @@
+__pycache__/
+report/
+*.mp3
+.env

@@ -1,0 +1,17 @@
+{
+  "device_id": "YOUR_WEDGIE_ID",
+  "text_size": 2,
+  "night_brightness": 15,
+  "night_from": "23:00",
+  "night_to": "07:00",
+  "blink_ms": 500,
+  "back_to_glance_s": 30,
+  "bg_fresh_min": 30,
+  "bg_is_working": true,
+  "bg_active_min": 3,
+  "backend_min_s": 120,
+  "backend_ignore": [],
+  "backend_names": {
+    "rclone": "rclone copy"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "apps": [
+    {
+      "mod": "claudedisplay",
+      "name": "Claude Display",
+      "about": "Your Claude Code sessions at a glance: green working, red your turn. Needs bridge.py running on the PC.",
+      "files": ["claudedisplay.py"],
+      "entry": "run",
+      "fw": "0.3.61",
+      "label": "#22c55e"
+    }
+  ]
+}
